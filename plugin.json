@@ -1,0 +1,17 @@
+{
+  "name": "gro-app-store-optimization-aso",
+  "displayName": "App Store Optimization (ASO) for Keywords, Screenshots, and Ratings (Tối ưu hóa App Store (ASO) cho từ khóa, ảnh chụp màn hình và đánh giá)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-app-store-optimization-aso",
+  "homepage": "https://github.com/vbc-official",
+  "description": "App Store Optimization (ASO) for Keywords, Screenshots, and Ratings | Tối ưu hóa App Store (ASO) cho từ khóa, ảnh chụp màn hình và đánh giá - Cải thiện khả năng hiển thị tự nhiên và tỷ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-app-store-optimization-aso (Tối ưu hóa App Store (ASO) cho từ khóa, ảnh chụp màn hình và đánh giá) to my current task",
+    "Validate inputs and checklist for gro-app-store-optimization-aso"
+  ]
+}
